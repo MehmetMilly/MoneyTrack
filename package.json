@@ -18,7 +18,7 @@
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
     "date-fns": "^4.2.1",
-    "firebase": "^12.13.0",
+    "firebase": "^13.5.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-router-dom": "^7.15.1",
